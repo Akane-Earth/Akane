@@ -9,7 +9,7 @@ Everything below can be checked on-chain. *(Fill in the items marked TODO.)*
 | Name / ticker | Akane / $AKANE |
 | Chain | Solana |
 | Contract address | `C1v7aMTYEwbbZfCq9zZtoQbC5MpdRKKimh45z6iYpump` |
-| Total supply | 1,000,000,000 (fixed) |
+| Total supply | 957,630M (fixed) |
 | Mint authority | None (no new tokens can be created) |
 | Freeze authority | None |
 | Launch | Pump.fun, graduated on 26 Nov 2026 |
