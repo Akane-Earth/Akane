@@ -27,6 +27,6 @@ Record hardware, model and settings here so others can repeat it.
 
 | Item | Value |
 | --- | --- |
-| Hardware | TODO |
-| Model | TODO |
+| Hardware |i7-7700K, 32 GB RAM|
+| Model | RX 5700 XT 8 GB |
 | Date tested | TODO |
