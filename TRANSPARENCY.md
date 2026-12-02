@@ -18,15 +18,14 @@ Everything below can be checked on-chain. *(Fill in the items marked TODO.)*
 
 | Item | Value |
 | --- | --- |
-| Creator wallet | `TODO: wallet address` |
-| Tokens held by creator | ~22,000,000 (≈2.2% of supply) |
-| Locked | ~12,500,000 via Streamflow until 1 May 2027 – [proof](TODO: Streamflow link) |
+| Creator wallet | HbmAtbAtbXuNSiRizw5yktukHcpzcH56S7hoBxPxu8J6` |
+| Tokens held by creator | ~22,500,000 (≈2.2% of supply) |
+| Locked | ~12,500,000 via Streamflow until 1 May 2027 – [| Locked | 12,500,000 via Streamflow until 1 May 2027 |
+| Lock 1 | 4,000,000 –(HhVeGogXsrGYUdBEq5hYVRRJ7jdeE3jHBEXvwgCjnDe4) |
+| Lock 2 | 3,500,000 – (22K8L5KjPxffm5oGXEEGvTDDVCGQiUyXifSq3TXWa3bEtLock 2 (3,500,000) was by mistake set to the token address as recipient. These tokens can most likely never be claimed and are effectively burned.) |
+| Lock 3 | 5,000,000 – (AU8DEhDKVCv2saxyAxdmMh9eAeW6M3Ytce7DakG52nkE) | |
 
 ## Use of funds
-
-*TODO: describe honestly, in your own words, what proceeds are used for.*
-
-Example wording:
 > Proceeds go to the project, including hardware to run Akane locally and an independent base for the founder to continue the mission.
 
 ## What we promise – and what we don't
